@@ -30,39 +30,47 @@ ISMAH provides a simple registry system through the `ArmorRendererRegistry` clas
 ## Example Implementation
 Below is an example of how to implement a renderer for a custom armor item:
 
-```java
-package com.example.mod;
 
-import com.github.razorplay01.ismah.api.CustomArmorRenderer;
-import com.mojang.blaze3d.vertex.PoseStack;
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.model.HumanoidModel;
-import net.minecraft.client.renderer.MultiBufferSource;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.HumanoidArm;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.ItemStack;
+    package com.example.mod;
 
-public class MyCustomArmorRenderer implements CustomArmorRenderer {
-    @Override
-    public boolean canRender(ItemStack stack) {
-        return stack.getItem() instanceof MyCustomArmorItem;
+    import com.github.razorplay01.ismah.api.CustomArmorRenderer;
+    import com.mojang.blaze3d.vertex.PoseStack;
+    import net.minecraft.client.Minecraft;
+    import net.minecraft.client.model.HumanoidModel;
+    import net.minecraft.client.renderer.MultiBufferSource;
+    import net.minecraft.resources.ResourceLocation;
+    import net.minecraft.world.entity.HumanoidArm;
+    import net.minecraft.world.entity.LivingEntity;
+    import net.minecraft.world.item.ItemStack;
+
+    public class MyCustomArmorRenderer implements CustomArmorRenderer {
+        @Override
+        public boolean canRender(ItemStack stack) {
+            return stack.getItem() instanceof MyCustomArmorItem;
+        }
+    
+        @Override
+        public void render(PoseStack poseStack, MultiBufferSource vertexConsumers, int light, ItemStack stack, HumanoidArm arm,     HumanoidModel<LivingEntity> playerModel) {
+            renderArmor(
+                poseStack, vertexConsumers, light, stack, arm, playerModel,
+                new MyCustomArmorModel(Minecraft.getInstance().getEntityModels().bakeLayer(MyModelLayers.CUSTOM_ARMOR)),
+                ResourceLocation.fromNamespaceAndPath("examplemod", "textures/armor/custom_armor.png")
+            );
+        }
     }
 
-    @Override
-    public void render(PoseStack poseStack, MultiBufferSource vertexConsumers, int light, ItemStack stack, HumanoidArm arm, HumanoidModel<LivingEntity> playerModel) {
-        renderArmor(
-            poseStack, vertexConsumers, light, stack, arm, playerModel,
-            new MyCustomArmorModel(Minecraft.getInstance().getEntityModels().bakeLayer(MyModelLayers.CUSTOM_ARMOR)),
-            ResourceLocation.fromNamespaceAndPath("examplemod", "textures/armor/custom_armor.png")
-        );
-    }
-}
+## Example Implementation
+***
 
-// Register it in your mod's main class:
-
-public class ExampleMod {
-    public ExampleMod() {
-        ArmorRendererRegistry.register(new MyCustomArmorRenderer());
+    public class ExampleMod {
+        public ExampleMod() {
+            ArmorRendererRegistry.register(new MyCustomArmorRenderer());
+        }
     }
-}
+
+## Notes
+***
+
+- Renderers are checked in the order they are registered. The first renderer that returns true for canRender is used.
+- Use renderArmor for standard humanoid armor rendering, or implement custom logic in render for unique effects.
+- Ensure your model and texture paths are correct to avoid rendering issues.
