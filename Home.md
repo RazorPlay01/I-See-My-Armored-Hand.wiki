@@ -16,4 +16,4 @@ ISMAH (In-Game Special Minecraft Armor Handler) allows players to see their equi
 To start using ISMAH, check out the [Installation](#installation) guide. Developers can jump to the [API Documentation](#api-documentation) to integrate their mods with ISMAH.
 
 ---
-[Next: Installation](#installation)
+[Next: Installation](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/Installation)
