@@ -4,7 +4,7 @@ Thank you for your interest in contributing to ISMAH! We welcome contributions f
 
 ## How to Contribute
 1. **Report Issues**: Found a bug? Report it on our [GitHub Issues](https://github.com/RazorPlay01/I-See-My-Armored-Hand/issues) page.
-2. **Suggest Features**: Have an idea for ISMAH? Share it on GitHub or our [Discord](#) (add link if applicable).
+2. **Suggest Features**: Have an idea for ISMAH? Share it on GitHub.
 3. **Submit Pull Requests**:
    - Fork the repository.
    - Create a branch for your changes (`git checkout -b feature/your-feature`).
@@ -22,8 +22,5 @@ To add support for a new mod:
 2. Register it in `ISMAHNeoForge` with a mod check (`isModLoaded`).
 3. Update the wiki's [Compatibility Examples](#compatibility-examples) section.
 
-## Contact
-Join our [Discord](#) or reach out via GitHub for questions or collaboration.
-
 ---
-[Back to Home](#home)
+[Back to Home](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki)
