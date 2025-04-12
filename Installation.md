@@ -4,12 +4,12 @@ This guide explains how to install ISMAH for Minecraft Fabric.
 
 ## Prerequisites
 - **Minecraft**: Version 1.XX.X (replace with supported versions).
-- **Fabric Loader**: Install the Fabric Loader from [FabricMC](https://fabricmc.net/).
-- **Fabric API**: Required for ISMAH to function. Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+- **Fabric Loader**
+- **NeoForge Loader**
 
 ## Steps
 1. **Download ISMAH**:
-   - Get the latest version of ISMAH from [CurseForge](#) or [Modrinth](#) (add links to your mod's pages).
+   - Get the latest version of ISMAH from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/i-see-my-armored-hand) or [Modrinth](https://modrinth.com/mod/ismah) (add links to your mod's pages).
    - Ensure you download the version compatible with your Minecraft version.
 
 2. **Install ISMAH**:
@@ -34,4 +34,4 @@ ISMAH supports compatibility with several mods, such as:
 These mods are not required but enhance ISMAH's functionality when installed.
 
 ---
-[Back to Home](#home) | [Next: Usage](#usage)
+[Back to Home](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki) | [Next: Usage](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/Usage)
