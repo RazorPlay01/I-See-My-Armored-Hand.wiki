@@ -62,8 +62,9 @@ Below is an example of how to implement a renderer for a custom armor item:
 ## Example Implementation
 ***
 
-    public class ExampleMod {
-        public ExampleMod() {
+    public class ExampleMod implements ClientModInitializer {
+        @Override
+        public void onInitializeClient() {
             ArmorRendererRegistry.register(new MyCustomArmorRenderer());
         }
     }
