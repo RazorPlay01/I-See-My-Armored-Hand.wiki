@@ -59,12 +59,21 @@ Below is an example of how to implement a renderer for a custom armor item:
         }
     }
 
-## Example Implementation
+## Example Fabric Implementation
 ***
 
     public class ExampleMod implements ClientModInitializer {
         @Override
         public void onInitializeClient() {
+            ArmorRendererRegistry.register(new MyCustomArmorRenderer());
+        }
+    }
+
+## Example NeoForge Implementation
+***
+    @Mod(ExampleMod.MOD_ID)
+    public class ExampleMod {
+        public void ExampleMod(IEventBus eventBus) {
             ArmorRendererRegistry.register(new MyCustomArmorRenderer());
         }
     }
