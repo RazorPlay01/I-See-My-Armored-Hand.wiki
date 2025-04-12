@@ -86,4 +86,4 @@ Below is an example of how to implement a renderer for a custom armor item:
 - Ensure your model and texture paths are correct to avoid rendering issues.
 
 ---
-[Back to Home](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki) | [Next: [FAQ]()
+[Back to Home](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki) | [Next: FAQ](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/FAQ)
