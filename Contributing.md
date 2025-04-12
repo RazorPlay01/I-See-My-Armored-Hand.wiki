@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to ISMAH! We welcome contributions from the community to improve the mod and its compatibility with other mods.
 
 ## How to Contribute
-1. **Report Issues**: Found a bug? Report it on our [GitHub Issues](link-to-issues) page.
+1. **Report Issues**: Found a bug? Report it on our [GitHub Issues](https://github.com/RazorPlay01/I-See-My-Armored-Hand/issues) page.
 2. **Suggest Features**: Have an idea for ISMAH? Share it on GitHub or our [Discord](#) (add link if applicable).
 3. **Submit Pull Requests**:
    - Fork the repository.
