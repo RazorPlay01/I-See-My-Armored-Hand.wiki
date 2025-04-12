@@ -20,7 +20,7 @@ Thank you for your interest in contributing to ISMAH! We welcome contributions f
 To add support for a new mod:
 1. Create a new class implementing `CustomArmorRenderer`.
 2. Register it in `ISMAHNeoForge` with a mod check (`isModLoaded`).
-3. Update the wiki's [Compatibility Examples](#compatibility-examples) section.
+3. Update the wiki's [Compatibility Examples](https://github.com/RazorPlay01/I-See-My-Armored-Hand/tree/1.21.(1)_multiloader/neoforge/src/main/java/com/github/razorplay01/ismah/compat) section.
 
 ---
 [Back to Home](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki)
