@@ -57,12 +57,12 @@ public class MyCustomArmorRenderer implements CustomArmorRenderer {
             ResourceLocation.fromNamespaceAndPath("examplemod", "textures/armor/custom_armor.png")
         );
     }
-}```
+}
 
-# Register it in your mod's main class:
-```java
+// Register it in your mod's main class:
+
 public class ExampleMod {
     public ExampleMod() {
         ArmorRendererRegistry.register(new MyCustomArmorRenderer());
     }
-}```
+}
