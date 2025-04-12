@@ -6,9 +6,9 @@ Welcome to the official wiki for **ISMAH**, a Minecraft Fabric mod that enhances
 ISMAH (In-Game Special Minecraft Armor Handler) allows players to see their equipped armor rendered in first-person view, adding immersion to Minecraft gameplay. It also provides a simple and flexible API for mod developers to register custom armor renderers, ensuring compatibility with their mods.
 
 ## Navigation
-- [Installation](#installation): How to install ISMAH.
-- [Usage](#usage): How to use ISMAH as a player.
-- [API Documentation](#api-documentation): Learn how to use the ISMAH API for custom armor rendering.
+- [Installation](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/Installation): How to install ISMAH.
+- [Usage](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/Usage): How to use ISMAH as a player.
+- [API Documentation](https://github.com/RazorPlay01/I-See-My-Armored-Hand/wiki/API-Documentation): Learn how to use the ISMAH API for custom armor rendering.
 - [Compatibility Examples](#compatibility-examples): See examples of compatibility with other mods.
 - [FAQ](#faq): Common questions and answers.
 - [Contributing](#contributing): How to contribute to ISMAH's development.
